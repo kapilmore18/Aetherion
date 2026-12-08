@@ -1,0 +1,10 @@
+Metric,AP,Client,Value
+ap_location,Access_Point_1,N/A,"(196.11, 68.76, 1)"
+ap_location,Access_Point_2,N/A,"(148.43, 64.63, 0)"
+ap_location,Access_Point_3,N/A,"(198.96, 100.82, 1)"
+ap_location,Access_Point_4,N/A,"(150.36, 104.76, 1)"
+802.11mc_location,N/A,Wireless_Node_5,0
+802.11mc_location,N/A,Wireless_Node_6,1
+802.11mc_location,N/A,Wireless_Node_7,1
+802.11mc_location,N/A,Wireless_Node_8,3
+802.11mc_location,N/A,Wireless_Node_9,5

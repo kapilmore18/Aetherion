@@ -1,0 +1,6 @@
+Metric,AP,Client,Value
+metric_drop_rate,ACCESS_POINT_3,WIRELESS_NODE_9,0.0
+metric_drop_rate,ACCESS_POINT_3,WIRELESS_NODE_8,0.0
+metric_drop_rate,ACCESS_POINT_2,WIRELESS_NODE_6,0.0
+metric_drop_rate,ACCESS_POINT_4,WIRELESS_NODE_7,0.0
+metric_drop_rate,ACCESS_POINT_1,WIRELESS_NODE_5,0.0

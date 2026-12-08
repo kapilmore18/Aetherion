@@ -1,0 +1,57 @@
+{
+  "CATALOGS": {
+    "DEFAULT": {
+      "desc": "Standard (Tput > 1Mbps, Retry < 10%)",
+      "max_tx_power": 60,
+      "min_tx_power": 5,
+      "dfs_allowed": false,
+      "latency_limit_us": 20000,
+      "min_width": "20",
+      "min_throughput_mbps": 1.0,
+      "max_retry_rate": 0.1,
+      "change_cooldown_steps": 10,
+      "blast_radius_max_changes": 1
+    },
+    "VOICE_CRITICAL": {
+      "desc": "Voice Opt",
+      "max_tx_power": 50,
+      "min_tx_power": 10,
+      "dfs_allowed": false,
+      "latency_limit_us": 15000,
+      "min_width": "20",
+      "min_throughput_mbps": 0.5,
+      "max_retry_rate": 0.01,
+      "change_cooldown_steps": 10,
+      "blast_radius_max_changes": 2
+    },
+    "HIGH_THROUGHPUT": {
+      "desc": "High Tput",
+      "max_tx_power": 80,
+      "min_tx_power": 20,
+      "dfs_allowed": true,
+      "latency_limit_us": 50000,
+      "min_width": "40",
+      "min_throughput_mbps": 10.0,
+      "max_retry_rate": 0.05,
+      "change_cooldown_steps": 5,
+      "blast_radius_max_changes": 2
+    }
+  },
+  "REWARD_PROFILES": {
+    "DEFAULT": {
+      "w_tput": 1.0,
+      "w_lat": 0.5,
+      "w_retry": 0.5
+    },
+    "VOICE_CRITICAL": {
+      "w_tput": 0.2,
+      "w_lat": 2.0,
+      "w_retry": 2.0
+    },
+    "HIGH_THROUGHPUT": {
+      "w_tput": 2.0,
+      "w_lat": 0.2,
+      "w_retry": 0.5
+    }
+  }
+}

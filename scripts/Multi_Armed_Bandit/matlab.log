@@ -1,0 +1,65 @@
+Reading dummy channel from: ucb_all_time_log.csv
+[Warning: Error reading dummy channel from CSV: The CSV file must contain a column named "ucb_selected_channel".] 
+[> In makeEnvwithInf (line 40)
+In run (line 112)] 
+Falling back to default dummyChannel = 11
+Parsing XML: C:\\Users\\harih\\Documents\\NetSim\\Workspaces\\netsim_without_modification\\mab_try\\Configuration.netsim (Wireless Devices Only)
+Parsed Device Table (Wireless Only):
+      Device_Type      Device_ID       Device_Name         PosX      PosY     PosZ    TxPower    Channel    Band    ConnectedTo
+    _______________    _________    __________________    ______    ______    ____    _______    _______    ____    ___________
+
+    {'ACCESSPOINT'}        1        {'Access_Point_1'}    171.69    96.074     0        100         1       2.4     {0×0 char} 
+    {'ACCESSPOINT'}        2        {'Access_Point_2'}     294.4    97.727     0        100         1       2.4     {0×0 char} 
+
+    Device_Type    Device_ID        Device_Name         PosX      PosY     PosZ    TxPower    Channel    Band       ConnectedTo    
+    ___________    _________    ___________________    ______    ______    ____    _______    _______    ____    __________________
+
+     {'NODE'}          3        {'Wireless_Node_3'}    129.23     53.43     0        100         1       2.4     {'Access_Point_1'}
+     {'NODE'}          4        {'Wireless_Node_4'}    269.57    48.802     0        100         1       2.4     {'Access_Point_2'}
+
+Detected 2 APs and 2 STAs in XML
+
+Adding Non-WLAN interference sources on 60x30 grid...
+ - Added 4 randomized BLE node pairs.
+ - Added 2 randomized Microwave interference models.
+ - Added 3 randomized Zigbee interference models.
+ - Added general 'Office' Path Loss model.
+Creating Original AP nodes...
+Creating Dummy AP nodes on Channel 11...
+Creating Original STA nodes based on XML 'CONNECTED_TO' attribute...
+ - STA Wireless_Node_3 will connect to AP Access_Point_1 (on Ch 1)
+ - STA Wireless_Node_4 will connect to AP Access_Point_2 (on Ch 1)
+Creating Dummy STA nodes on Channel 11...
+ - STA Wireless_Node_3 will connect to AP Access_Point_1 (on Ch 11)
+ - STA Wireless_Node_4 will connect to AP Access_Point_2 (on Ch 11)
+
+Associating Original stations...
+Original association complete.
+Associating Dummy stations...
+Dummy association complete.
+Adding traffic with 1460-byte packets...
+
+Added 8 total WLAN nodes to the simulator.
+Simulator now contains a total of 16 nodes (WLAN + Interference).
+Attached IQ capture object to all 16 nodes.
+Running WLAN simulation with interference...
+[Warning: Connection between Central LE 3 and Peripheral LE 3 is terminated because no valid transmission exists till the supervision time expiry.] 
+[> In ble.internal/linkLayerConnections/checkSupervisionTimer (line 1154)
+In ble.internal/linkLayerConnections/updateAndCheckTimers (line 1119)
+In ble.internal/linkLayerConnections/runStateMachine (line 640)
+In ble.internal/linkLayerConnections/run (line 511)
+In bluetoothLENode/runLayers (line 1484)
+In bluetoothLENode/run (line 1268)
+In wirelessNetworkSimulator/run (line 306)
+In makeEnvwithInf (line 382)
+In run (line 112)] 
+[Warning: Connection between Central LE 4 and Peripheral LE 4 is terminated because no valid transmission exists till the supervision time expiry.] 
+[> In ble.internal/linkLayerConnections/checkSupervisionTimer (line 1154)
+In ble.internal/linkLayerConnections/updateAndCheckTimers (line 1119)
+In ble.internal/linkLayerConnections/runStateMachine (line 640)
+In ble.internal/linkLayerConnections/run (line 511)
+In bluetoothLENode/runLayers (line 1484)
+In bluetoothLENode/run (line 1268)
+In wirelessNetworkSimulator/run (line 306)
+In makeEnvwithInf (line 382)
+In run (line 112)] 

@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+metric_uplink_per_p95,ACCESS_POINT_1,nil,0.0667
+metric_uplink_per_p95,ACCESS_POINT_2,nil,0.5779
+metric_uplink_per_p95,ACCESS_POINT_3,nil,0.9084
+metric_uplink_per_p95,ACCESS_POINT_4,nil,0.5324

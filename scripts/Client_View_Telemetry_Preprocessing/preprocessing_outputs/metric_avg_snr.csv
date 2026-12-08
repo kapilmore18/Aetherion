@@ -1,0 +1,10 @@
+Metric,AP,Client,Value
+avg_snr,ACCESS_POINT_1,nil,40.774
+avg_snr,ACCESS_POINT_2,nil,35.0566
+avg_snr,ACCESS_POINT_3,nil,31.112
+avg_snr,ACCESS_POINT_4,nil,31.4875
+avg_snr,nil,WIRELESS_NODE_5,40.774
+avg_snr,nil,WIRELESS_NODE_6,35.0566
+avg_snr,nil,WIRELESS_NODE_7,31.4875
+avg_snr,nil,WIRELESS_NODE_8,31.7904
+avg_snr,nil,WIRELESS_NODE_9,29.9725

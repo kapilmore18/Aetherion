@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+metric_median_downlink_throughput_edge,ACCESS_POINT_1,nil,4.1971
+metric_median_downlink_throughput_edge,ACCESS_POINT_2,nil,6.6857
+metric_median_downlink_throughput_edge,ACCESS_POINT_3,nil,8.9436
+metric_median_downlink_throughput_edge,ACCESS_POINT_4,nil,5.1074

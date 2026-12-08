@@ -1,0 +1,66 @@
+{
+    "52": {
+        "status": "clear",
+        "last_checked": 100.0
+    },
+    "56": {
+        "status": "Blocked",
+        "last_checked": 135.0
+    },
+    "60": {
+        "status": "clear",
+        "last_checked": 170.0
+    },
+    "64": {
+        "status": "clear",
+        "last_checked": 205.0
+    },
+    "100": {
+        "status": "Blocked",
+        "last_checked": 240.0
+    },
+    "104": {
+        "status": "clear",
+        "last_checked": 275.0
+    },
+    "108": {
+        "status": "clear",
+        "last_checked": 310.0
+    },
+    "112": {
+        "status": "Blocked",
+        "last_checked": 345.0
+    },
+    "116": {
+        "status": "clear",
+        "last_checked": 380.0
+    },
+    "120": {
+        "status": "Blocked",
+        "last_checked": 415.0
+    },
+    "124": {
+        "status": "clear",
+        "last_checked": 450.0
+    },
+    "128": {
+        "status": "clear",
+        "last_checked": 485.0
+    },
+    "132": {
+        "status": "clear",
+        "last_checked": 520.0
+    },
+    "136": {
+        "status": "Blocked",
+        "last_checked": 555.0
+    },
+    "140": {
+        "status": "clear",
+        "last_checked": 590.0
+    },
+    "144": {
+        "status": "clear",
+        "last_checked": 625.0
+    }
+}

@@ -1,0 +1,6 @@
+Metric,AP,Client,Value
+metric_retry_asymmetry,ACCESS_POINT_3,WIRELESS_NODE_9,0.4968
+metric_retry_asymmetry,ACCESS_POINT_3,WIRELESS_NODE_8,-0.0011
+metric_retry_asymmetry,ACCESS_POINT_2,WIRELESS_NODE_6,0.0194
+metric_retry_asymmetry,ACCESS_POINT_4,WIRELESS_NODE_7,0.0406
+metric_retry_asymmetry,ACCESS_POINT_1,WIRELESS_NODE_5,0.0162

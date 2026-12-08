@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+metric_downlink_mcs_p50,ACCESS_POINT_1,nil,1.54
+metric_downlink_mcs_p50,ACCESS_POINT_2,nil,2.79
+metric_downlink_mcs_p50,ACCESS_POINT_3,nil,2.01
+metric_downlink_mcs_p50,ACCESS_POINT_4,nil,2.21

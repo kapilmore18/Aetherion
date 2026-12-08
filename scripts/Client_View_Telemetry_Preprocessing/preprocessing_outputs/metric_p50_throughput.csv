@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+metric_p50_throughput,ACCESS_POINT_1,nil,3.833
+metric_p50_throughput,ACCESS_POINT_2,nil,5.4634
+metric_p50_throughput,ACCESS_POINT_3,nil,8.9436
+metric_p50_throughput,ACCESS_POINT_4,nil,4.166

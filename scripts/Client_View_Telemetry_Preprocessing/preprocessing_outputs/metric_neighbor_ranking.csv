@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+neighbor_report,Access_Point_1,nil,"('Access_Point_3', 'Access_Point_2')"
+neighbor_report,Access_Point_2,nil,"('Access_Point_4', 'Access_Point_1')"
+neighbor_report,Access_Point_3,nil,"('Access_Point_1', 'Access_Point_4')"
+neighbor_report,Access_Point_4,nil,"('Access_Point_2', 'Access_Point_3')"

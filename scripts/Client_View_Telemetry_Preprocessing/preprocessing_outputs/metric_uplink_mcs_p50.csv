@@ -1,0 +1,5 @@
+Metric,AP,Client,Value
+metric_uplink_mcs_p50,ACCESS_POINT_1,mil,1.54
+metric_uplink_mcs_p50,ACCESS_POINT_2,mil,2.89
+metric_uplink_mcs_p50,ACCESS_POINT_3,mil,1.99
+metric_uplink_mcs_p50,ACCESS_POINT_4,mil,2.28

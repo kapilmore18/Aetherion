@@ -1,0 +1,206 @@
+/* Font Face Declarations for Helvetica Neue, Roboto, and Myriad Pro */
+
+/* ============================================
+   HELVETICA NEUE
+   ============================================ */
+
+/* Helvetica Neue Light */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue Light'), local('HelveticaNeue-Light');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Light Italic */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue Light Italic'), local('HelveticaNeue-LightItalic');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Helvetica Neue Regular */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue'), local('HelveticaNeue-Regular'), local('HelveticaNeue');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Italic */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue Italic'), local('HelveticaNeue-Italic');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Helvetica Neue Bold */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue Bold'), local('HelveticaNeue-Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Bold Italic */
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: local('Helvetica Neue Bold Italic'), local('HelveticaNeue-BoldItalic');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ============================================
+   ROBOTO (via Google Fonts + local fallback)
+   ============================================ */
+
+/* Roboto Light */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto Light'), local('Roboto-Light'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc4.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc-.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Roboto Light Italic */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto Light Italic'), local('Roboto-LightItalic'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc3CsTKlA.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc0CsQ.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Roboto Regular */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto'), local('Roboto-Regular'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxP.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxK.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Roboto Italic */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto Italic'), local('Roboto-Italic'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzI.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzQ.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Roboto Bold */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto Bold'), local('Roboto-Bold'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc4.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc-.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Roboto Bold Italic */
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto Bold Italic'), local('Roboto-BoldItalic'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic3CsTKlA.woff2') format('woff2'),
+       url('https://fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic0CsQ.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ============================================
+   MYRIAD PRO
+   ============================================ */
+
+/* Myriad Pro Light */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Light'), local('MyriadPro-Light');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Myriad Pro Light Italic */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Light Italic'), local('MyriadPro-LightItalic');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Myriad Pro Regular */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro'), local('MyriadPro-Regular'), local('MyriadPro');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Myriad Pro Italic */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Italic'), local('MyriadPro-Italic');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Myriad Pro Semibold */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Semibold'), local('MyriadPro-Semibold');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Myriad Pro Semibold Italic */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Semibold Italic'), local('MyriadPro-SemiboldItalic');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Myriad Pro Bold */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Bold'), local('MyriadPro-Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Myriad Pro Bold Italic */
+@font-face {
+  font-family: 'Myriad Pro';
+  src: local('Myriad Pro Bold Italic'), local('MyriadPro-BoldItalic');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+

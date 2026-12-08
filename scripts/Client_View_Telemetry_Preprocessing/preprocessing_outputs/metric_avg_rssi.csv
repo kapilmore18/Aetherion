@@ -1,0 +1,10 @@
+Metric,AP,Client,Value
+avg_rssi,ACCESS_POINT_1,nil,-60.0436
+avg_rssi,ACCESS_POINT_2,nil,-65.761
+avg_rssi,ACCESS_POINT_3,nil,-69.7056
+avg_rssi,ACCESS_POINT_4,nil,-69.3302
+avg_rssi,nil,WIRELESS_NODE_5,-60.0436
+avg_rssi,nil,WIRELESS_NODE_6,-65.761
+avg_rssi,nil,WIRELESS_NODE_7,-69.3302
+avg_rssi,nil,WIRELESS_NODE_8,-69.0273
+avg_rssi,nil,WIRELESS_NODE_9,-70.8452
